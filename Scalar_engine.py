@@ -1,4 +1,3 @@
-import numpy as np
 
 # define the Value class
 class Value:
